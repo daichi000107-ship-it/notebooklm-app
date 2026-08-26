@@ -4,7 +4,7 @@ from pathlib import Path
 
 NOTES_FILE = Path("notes.json")
 
-st.title("はじめてのStreamlitアプリ")
+st.title("ナレッジ共有システム(プロトタイプ)")
 
 name = st.text_input("あなたの名前を入力してください")
 
