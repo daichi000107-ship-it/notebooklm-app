@@ -6,7 +6,7 @@ NOTES_FILE = Path("notes.json")
 
 st.title("ナレッジ共有システム(プロトタイプ)")
 
-name = st.text_input("あなたの名前を入力してください")
+name = st.text_input("あなたの名前を教えてください")
 
 if name:
     st.write(f"こんにちは、{name}さん！")
